@@ -1,1 +1,2 @@
 qmk setup -H D:/keyboard/qmk_firmware
+qmk config user.keyboard=keebio/iris/rev8

@@ -1,1 +1,2 @@
 qmk compile -kb keebio/iris/rev8 -km default
+qmk compile -kb keebio/iris/rev8 -km higher_scan_rate
