@@ -42,6 +42,11 @@
             }
         }
     },
+    "host": {
+        "default": {
+            "nkro": true
+        }
+    },
     "processor": "RP2040",
     "usb": {
         "device_version": "8.0.0",
